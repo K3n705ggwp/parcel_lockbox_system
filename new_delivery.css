@@ -1,0 +1,52 @@
+body.setup-page {
+  font-family: sans-serif;
+  background: #f9fafa;
+  padding: 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.btn {
+  margin-top: 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.back-btn {
+  background: none;
+  color: #007bff;
+  border: none;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.step-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+}

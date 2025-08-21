@@ -1,0 +1,224 @@
+/* Reset & Base Styles */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fc;
+    color: #333;
+}
+
+a {
+    color: #0d1a26;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3 {
+    margin-bottom: 0.5em;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2em;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 1em 2em;
+    border-bottom: 1px solid #e0e0e0;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.setup-button {
+    background-color: #0d1a26;
+    color: white;
+    padding: 0.6em 1.2em;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-left: 0.5em;
+}
+
+.setup-button:hover {
+    background-color: #162c3a;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    gap: 1em;
+    margin: 1em 0;
+    flex-wrap: wrap;
+}
+
+.tab {
+    background: #f1f5f9;
+    padding: 0.5em 1em;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.tab.active {
+    background: white;
+    border: 1px solid #ccc;
+    border-bottom: none;
+    font-weight: bold;
+}
+
+/* Dashboard Cards */
+.card-container {
+    display: flex;
+    gap: 1em;
+    margin-bottom: 2em;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 1.5em;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 18px;
+    margin-bottom: 0.5em;
+}
+
+.card .count {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.card .subtext {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 1em;
+}
+
+/* Delivery Boxes */
+.delivery-box {
+    background: white;
+    border: 1px solid #dcdcdc;
+    border-radius: 10px;
+    padding: 1em;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+    position: relative;
+}
+
+/* Status Tags */
+.status {
+    position: absolute;
+    top: 1em;
+    right: 1em;
+    font-size: 12px;
+    padding: 0.2em 0.6em;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.status.pending {
+    background: #fff4cc;
+    color: #8a6d3b;
+}
+
+.status.delivered {
+    background: #d4edda;
+    color: #155724;
+}
+
+/* Delivery Info */
+.delivery-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 0.5em;
+    column-gap: 1em;
+    margin-top: 1em;
+}
+
+.delivery-info div {
+    display: flex;
+    align-items: center;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 0.5em;
+    flex-wrap: wrap;
+    margin-top: 1em;
+}
+
+.button,
+button {
+    padding: 0.5em 1em;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.button.cancel,
+button.cancel {
+    background: white;
+    border: 1px solid #ccc;
+    color: #333;
+}
+
+.button.mark,
+button.mark {
+    background: #0d1a26;
+    color: white;
+    border: none;
+}
+
+.button:hover,
+button:hover {
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .delivery-info {
+        grid-template-columns: 1fr;
+    }
+
+    .card-container {
+        flex-direction: column;
+    }
+
+    .header-buttons {
+        flex-direction: column;
+    }
+}
+
+/* Optional Lock Toggle Switch */
+input[type="checkbox"] {
+    accent-color: #0d1a26;
+    transform: scale(1.3);
+    margin-left: 0.5em;
+}
